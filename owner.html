@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="zh-Hant"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>擁有人登入｜AI行銷與流通創新應用</title>
+<meta name="description" content="AI行銷與流通創新應用：行銷→流通→物流，用 AI 做出自己的微型品牌">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fff7ec">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script>window.SITE_ROOT="";</script>
+</head><body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header class="site-header"><div class="wrap bar">
+<a class="brand" href="index.html"><span class="logo">🐣</span><span><b>AI行銷與流通創新應用</b><small>課程學習網站・週一班</small></span></a>
+<button class="burger" aria-label="開啟選單" aria-expanded="false" id="burger">☰</button>
+<nav id="nav" aria-label="主選單"><a href="index.html">首頁</a><a href="syllabus.html">授課大綱</a><a href="weeks.html">每週進度</a><a href="templates.html">範本下載</a><a href="reports.html">期中期末報告</a><a href="ai-rules.html">AI 使用規範</a></nav>
+</div></header>
+<main id="main">
+
+<section class="pagehead"><div class="wrap"><p class="eyebrow">Owner only</p><h1>擁有人登入</h1><p class="lead">登入後，各頁會出現「顯示／隱藏」開關；沒有登入的人看不到任何開關。</p></div></section>
+<div class="wrap" id="ownerlogin">
+ <div class="two2">
+ <div class="box">
+  <h3>🔑 登入（僅限 GitHub 倉庫擁有人）</h3>
+  <form id="lf" autocomplete="off">
+   <label class="fl">GitHub 帳號（倉庫擁有人）<input id="o" required placeholder="例如 your-name"></label>
+   <label class="fl">倉庫名稱<input id="r" required placeholder="例如 ai-marketing-course"></label>
+   <label class="fl">Personal Access Token<input id="t" type="password" required placeholder="github_pat_…" autocomplete="off"></label>
+   <details class="adv"><summary>進階設定</summary>
+    <label class="fl">開關檔路徑<input id="p" value="data/visibility.json"></label>
+    <label class="fl">分支（留空＝倉庫預設分支）<input id="b" placeholder="main"></label>
+   </details>
+   <button class="btn primary" type="submit">驗證並啟用擁有人模式</button>
+  </form>
+  <p id="lmsg" class="lmsg" role="status"></p>
+  <div id="lout" hidden><p>✅ 目前已是擁有人模式：<b id="who"></b></p><a class="btn primary" href="templates.html">前往範本下載頁</a> <button class="btn" id="logout" type="button">登出（清除此瀏覽器的 token）</button></div>
+ </div>
+ <div class="box">
+  <h3>📝 如何取得 Token（約 1 分鐘）</h3>
+  <ol>
+   <li>登入 GitHub → 右上頭像 → <b>Settings</b> → <b>Developer settings</b> → <b>Personal access tokens</b> → <b>Fine-grained tokens</b> → <b>Generate new token</b>。</li>
+   <li><b>Repository access</b> 選 <b>Only select repositories</b>，只選這個課程倉庫。</li>
+   <li><b>Permissions → Repository permissions → Contents</b> 設為 <b>Read and write</b>（Metadata 會自動為 Read-only）。</li>
+   <li>產生後複製 token，貼到左邊欄位。</li>
+  </ol>
+  <p class="muted sm">安全說明：token 只存放在你這台電腦的瀏覽器（localStorage），不會寫進網站或倉庫。請只在自己的裝置登入，用完可按「登出」。token 權限限定於此倉庫，即使外洩也無法動到其他倉庫；懷疑外洩時到 GitHub 刪除該 token 即可。</p>
+  <p class="muted sm">沒有 token 的人即使知道此頁網址，也無法看到或操作任何開關。</p>
+ </div></div>
+</div>
+<script src="assets/owner.js"></script>
+</main>
+<footer class="site-footer"><div class="wrap">
+<div><b>AI行銷與流通創新應用</b><br><span>Application of AI in Marketing, Distribution &amp; Logistics Innovation</span><br><span>115學年度第2學期・週一班｜中國科技大學 管理學院 行銷與流通管理系</span></div>
+<div class="fnav"><a href="index.html">首頁</a><a href="syllabus.html">授課大綱</a><a href="weeks.html">每週進度</a><a href="templates.html">範本下載</a><a href="reports.html">期中期末報告</a><a href="ai-rules.html">AI 使用規範</a></div>
+<p class="note">本站內容整理自課程授課大綱與作業範本；工具額度與功能以當學期實際可用版本為準。進度勾選僅儲存在您自己的瀏覽器中。</p>
+</div></footer>
+<script src="assets/items.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

@@ -1,0 +1,23 @@
+{
+  "note": "由擁有人模式自動維護；true＝學生可見，false＝隱藏。",
+  "items": {
+    "syllabus": true,
+    "w01": false,
+    "w02": false,
+    "w04": false,
+    "w05": false,
+    "w06": false,
+    "w07": false,
+    "w10": false,
+    "w11": false,
+    "w12": false,
+    "w13": false,
+    "w14": false,
+    "w15": false,
+    "w16": false,
+    "w17": false,
+    "midterm": false,
+    "final": false,
+    "pack": false
+  }
+}
